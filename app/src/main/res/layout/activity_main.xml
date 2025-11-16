@@ -11,12 +11,12 @@
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
-        android:layout_height="70dp"
+        android:layout_height="80dp"
         app:layout_constraintTop_toTopOf="parent"
         android:background="@color/primaryColor"
         android:paddingTop="40dp"
         app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
-        app:title="Route"
+        app:title="Contact App"
         app:titleTextAppearance="@style/Toolbar.Title"
         app:titleTextColor="@color/white" />
     <com.airbnb.lottie.LottieAnimationView

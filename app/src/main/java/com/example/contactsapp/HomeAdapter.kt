@@ -5,7 +5,8 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.contactsapp.databinding.ItemBinding
 
-class HomeAdapter(var myList: MutableList<ContactItem>) : RecyclerView.Adapter<HomeAdapter.ViewHolder>() {
+class HomeAdapter(var myList: MutableList<ContactItem>
+) : RecyclerView.Adapter<HomeAdapter.ViewHolder>() {
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int
@@ -24,6 +25,11 @@ class HomeAdapter(var myList: MutableList<ContactItem>) : RecyclerView.Adapter<H
         holder.binding.tvName.text = contact.name
         holder.binding.tvEmail.text = contact.email
         holder.binding.tvPhoneNumber.text = contact.phone
+//        holder.binding.imageDelete.setOnClickListener {
+//            onDelete(position)
+//            (holder.itemView.context as HomeActivity).updateUi()
+//
+//        }
          holder.binding.imageDelete.setOnClickListener {
              deleteItem(position)
              (holder.itemView.context as HomeActivity).updateUi()
